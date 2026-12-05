@@ -31,9 +31,9 @@
   ],
   "canonical_project": "google-slides-mcp",
   "effective_hashes": {
-    "claude": "29d9eccb28f83301802a84ea59035922f6b752b4791e3d34a00c7613e81f102a",
-    "codex": "29d9eccb28f83301802a84ea59035922f6b752b4791e3d34a00c7613e81f102a",
-    "warp": "29d9eccb28f83301802a84ea59035922f6b752b4791e3d34a00c7613e81f102a"
+    "claude": "f6449dd1a93bca5eba41982ab0e3cd31601f9998debe8aacf0abe6499f16f26e",
+    "codex": "f6449dd1a93bca5eba41982ab0e3cd31601f9998debe8aacf0abe6499f16f26e",
+    "warp": "f6449dd1a93bca5eba41982ab0e3cd31601f9998debe8aacf0abe6499f16f26e"
   },
   "harness_type": "mcp-server",
   "ledger_writer": {
@@ -42,7 +42,7 @@
   },
   "resolver_version": "1.1.0",
   "schema_version": 2,
-  "source_fingerprint": "sha256:e5145642e1cd4c301c2d8a90fbebe476876ae43caa45235633d5de8df915c473",
+  "source_fingerprint": "sha256:85bd870afe2d8519fd01c9c3e0f62e004c24efb0d189f92f85fcbb4597ca239a",
   "surfaces": [
     {
       "asset_revisions": [],
@@ -69,9 +69,9 @@
         }
       ],
       "client": "claude",
-      "content_digest": "sha256:83c6f6b83204cbe032b279a06ba9c93ca95a168ca702a4f1d4ac5ce6f91ef629",
+      "content_digest": "sha256:b4b7076936993a821a18e969cdeff56853642917ab0e2212c1a4401f7e2eb932",
       "kind": "constitution",
-      "materialization_digest": "sha256:3e9ee9244f7ff8b7033938a739532d96f943efba08cf814d14596e2f84789bb3",
+      "materialization_digest": "sha256:f7b9a17764ec1fdd95dbb879123aebea72fa8cdecf822dc96e1d944a668599c8",
       "probe": "fresh-instruction-discovery",
       "source_revision": "sha256:84556fce4f422c96be97f32ac7e8c639f51e9854e32e3f28fce9ec115b90b11e",
       "symlink_policy": "forbidden",
@@ -83,7 +83,7 @@
       "asset_revisions": [
         {
           "asset_id": "ai-model-selection",
-          "source_revision": "a6fadd94b7b6a8bcbebbd86e1db295ff90c62a89f22fcc098fcf4fa281e787ce"
+          "source_revision": "541600c89ee2570019423327f499975b1a5d8750d089b8372c7f60ddb02ed2f2"
         },
         {
           "asset_id": "ai-worker-watch",
@@ -167,15 +167,15 @@
         },
         {
           "asset_id": "worktree-rule",
-          "source_revision": "22fdd2cbea2bf9eded9833dd4884be21db05818966e46daa7dc58277548bfd9e"
+          "source_revision": "21fff355087f43dcc274a5625b26499de38aba7b6a4d90d536da631ab88f0108"
         }
       ],
       "client": "claude",
-      "content_digest": "sha256:c09f7942d8a7511da42695c9047fcd9c3dcbcfd1d53f4f4c0fd01a6376b642a2",
+      "content_digest": "sha256:ab287121fcf831a5faac4ab9c3b5b1621176d5b278d288540278f99fb6989f2b",
       "kind": "rule",
-      "materialization_digest": "sha256:7a2baade353352bfc4b6d44ea961844df63f7ee8c161ca94883858242c5d3937",
+      "materialization_digest": "sha256:8d4d264582b3371795b3a7ccc2db115d7a27dddfdb0153fd0fd7b5908fe4a7b4",
       "probe": "fresh-rule-discovery",
-      "source_revision": "sha256:d5fccedac29f5000e0b2777ab838525b80c22cd3a5414a83e0830937ee8e4b9a",
+      "source_revision": "sha256:0dfc60e3e86315f970c05359959c87017142fd5d3382bfd39d619bd7762d16e9",
       "symlink_policy": "forbidden",
       "target": ".claude/rules",
       "writer_id": "deploy-rules",
@@ -206,9 +206,9 @@
         }
       ],
       "client": "codex",
-      "content_digest": "sha256:83c6f6b83204cbe032b279a06ba9c93ca95a168ca702a4f1d4ac5ce6f91ef629",
+      "content_digest": "sha256:b4b7076936993a821a18e969cdeff56853642917ab0e2212c1a4401f7e2eb932",
       "kind": "constitution",
-      "materialization_digest": "sha256:07b2f60b7571a6c4968ac2be02464110a5c242c6885420385495bac826eb3cff",
+      "materialization_digest": "sha256:1fba9383da4650ecb2a917fed1e61ca1fd4d9c50eb856330048145f5be37aad9",
       "probe": "fresh-instruction-discovery",
       "source_revision": "sha256:84556fce4f422c96be97f32ac7e8c639f51e9854e32e3f28fce9ec115b90b11e",
       "symlink_policy": "forbidden",
@@ -220,7 +220,7 @@
       "asset_revisions": [
         {
           "asset_id": "ai-model-selection",
-          "source_revision": "a6fadd94b7b6a8bcbebbd86e1db295ff90c62a89f22fcc098fcf4fa281e787ce"
+          "source_revision": "541600c89ee2570019423327f499975b1a5d8750d089b8372c7f60ddb02ed2f2"
         },
         {
           "asset_id": "ai-worker-watch",
@@ -304,15 +304,15 @@
         },
         {
           "asset_id": "worktree-rule",
-          "source_revision": "22fdd2cbea2bf9eded9833dd4884be21db05818966e46daa7dc58277548bfd9e"
+          "source_revision": "21fff355087f43dcc274a5625b26499de38aba7b6a4d90d536da631ab88f0108"
         }
       ],
       "client": "codex",
-      "content_digest": "sha256:83c6f6b83204cbe032b279a06ba9c93ca95a168ca702a4f1d4ac5ce6f91ef629",
+      "content_digest": "sha256:b4b7076936993a821a18e969cdeff56853642917ab0e2212c1a4401f7e2eb932",
       "kind": "rule",
-      "materialization_digest": "sha256:2d55fd8af51492e9ca6028d0d7cd31bc4fbaa1e6465d1ac1e781cbbc313df1a7",
+      "materialization_digest": "sha256:963d257c14e11a58ac134c4a1423d12588dec46ef223a97562ce6b995b038eac",
       "probe": "fresh-rule-discovery",
-      "source_revision": "sha256:d531e51e54bebfc8458afc271a9c758350140d6a0908a21b236dbbb1b465e08f",
+      "source_revision": "sha256:df10c7f9719af8a0f7b397d8b5c498974e197e605714fc2c0bd0eeaca07496a7",
       "symlink_policy": "forbidden",
       "target": "AGENTS.md",
       "writer_id": "generate-agents-md",
@@ -330,9 +330,9 @@
         }
       ],
       "client": "warp",
-      "content_digest": "sha256:83c6f6b83204cbe032b279a06ba9c93ca95a168ca702a4f1d4ac5ce6f91ef629",
+      "content_digest": "sha256:b4b7076936993a821a18e969cdeff56853642917ab0e2212c1a4401f7e2eb932",
       "kind": "constitution",
-      "materialization_digest": "sha256:bdc2efcb00a5893fc81d17726ad7a99215766a9964c155346275d44b409232f7",
+      "materialization_digest": "sha256:26f9566e9b0c8c78520f61cb3fb998210a57a11179ced948c4be4c3f4af40d56",
       "probe": "fresh-instruction-discovery",
       "source_revision": "sha256:84556fce4f422c96be97f32ac7e8c639f51e9854e32e3f28fce9ec115b90b11e",
       "symlink_policy": "forbidden",
@@ -344,7 +344,7 @@
       "asset_revisions": [
         {
           "asset_id": "ai-model-selection",
-          "source_revision": "a6fadd94b7b6a8bcbebbd86e1db295ff90c62a89f22fcc098fcf4fa281e787ce"
+          "source_revision": "541600c89ee2570019423327f499975b1a5d8750d089b8372c7f60ddb02ed2f2"
         },
         {
           "asset_id": "ai-worker-watch",
@@ -424,15 +424,15 @@
         },
         {
           "asset_id": "worktree-rule",
-          "source_revision": "22fdd2cbea2bf9eded9833dd4884be21db05818966e46daa7dc58277548bfd9e"
+          "source_revision": "21fff355087f43dcc274a5625b26499de38aba7b6a4d90d536da631ab88f0108"
         }
       ],
       "client": "warp",
-      "content_digest": "sha256:83c6f6b83204cbe032b279a06ba9c93ca95a168ca702a4f1d4ac5ce6f91ef629",
+      "content_digest": "sha256:b4b7076936993a821a18e969cdeff56853642917ab0e2212c1a4401f7e2eb932",
       "kind": "rule",
-      "materialization_digest": "sha256:26580c5d9b4b9c47c3b9a485e8fc26d29223be56238d13d06b50ee2ee0a29460",
+      "materialization_digest": "sha256:9abf1a3e2c623865d49012fbc31437fb7fd31dd26c1ceaab1f7a21edeef83b88",
       "probe": "fresh-rule-discovery",
-      "source_revision": "sha256:7e1ea96c216c282f2df5ad9a6cba863c2c9f43dcb05450a3f0079673cce5d18a",
+      "source_revision": "sha256:5c1a4a2ff40a2263a395eccdb60cf815b5d00f66afd7ed12dd60cf14b4b3a265",
       "symlink_policy": "forbidden",
       "target": "AGENTS.md",
       "writer_id": "generate-agents-md",
