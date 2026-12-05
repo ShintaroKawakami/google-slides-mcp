@@ -3,7 +3,7 @@
   "rules": {
     "ai-model-selection.md": {
       "asset_id": "ai-model-selection",
-      "sha256": "929ca101382c4b0837ef73b89f22c1c95f0fff67a2f5c943372039e38ddac5a2",
+      "sha256": "9a3edc4ac404772c86e0875f9299bb46f74c09d8cd437980a0440ab40940de0a",
       "source": ".claude/rules/general/ai-model-selection.md"
     },
     "ai-worker-watch.md": {
@@ -108,7 +108,7 @@
     },
     "worktree-rule.md": {
       "asset_id": "worktree-rule",
-      "sha256": "2ad49ae373ea4e802320f269594511fa03dc84e8b7a85f2c6685afb0055bcec0",
+      "sha256": "bb36727e2d7aeff9a5a3aebdddf9102432850a29526533199772e0648ecc1d0b",
       "source": ".claude/rules/general/worktree-rule.md"
     }
   },

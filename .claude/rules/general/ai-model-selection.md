@@ -73,7 +73,13 @@ paths:
 
 **境界（2026-08-08・2026-10-09 改定）**: 1ファイル・数行の直しは Claude の PM 役（Fable など）が直接やってよい（正本は `agents.yaml` の `task_routing.fable_usage_policy.small_direct_edit`。Sol など実装禁止のモデルは対象外）。それより大きい小実装（見積り10分未満）とガバナンス領域（`.claude/` `hook` 等の worker 編集不可領域）のまとまった実装はサブエージェント内製、大タスク・並列・大量読みは worker（判定手順は `skills/agent-dispatch` が正本）。Claude Code の実装サブエージェントは **Haiku（現行 5.5・可変・既定 medium）** を主力とし、大規模・高難度・複数ファイルは **Sonnet（既定 high）** を使う。Codex の実装サブエージェントは **Codexの台帳既定（既定 max・fallback Luna）**。どちらも作業量・難度に応じて **medium / high / xhigh / max** を使い分ける。
 
-**三役の呼称**: 監督=Claude / Codex / Cursor（PM クライアント）／参謀=Kimi（現行 K3.1 Pro）／職人=CodeBar残量と task fit で配分する Codexの台帳既定（量に応じ medium〜max）・Kimi K3.1 Pro・GLM 5.3 系・Gemini Flash High。Kimi K2.8 Preview・K3 は明示指定の互換経路で、実装のfallbackにはしない（敵対的レビューの担当は台帳を参照）。OpenCode GoはAI Worker候補から除外する。現行モデルと経路の正本は `agents.yaml#model_catalog` と `worker_delegation`。
+<!-- [2026-12-03][feat]
+背景: 伸太郎さん 2026-12-03 の依頼と回答。AI Worker の担当に Devin（SWE-2.1）を加える。
+  守るべき業務ルール: Devin は前払いの残高を自動で使い続けるため、残量が測れて上限未満の時だけ使う。
+  他案不採用: 名指しの時だけ使う案（2026-11-21）は、2026-12-03 の本人回答「自動の振り分けにも入れる」で改めた。
+対応: 職人の並びに Devin を足し、残量の条件を1行で書いた。任せ方の正本は agent-dispatch。
+-->
+**三役の呼称**: 監督=Claude / Codex / Cursor（PM クライアント）／参謀=Kimi（現行 K3.1 Pro）／職人=CodeBar残量と task fit で配分する Codexの台帳既定（量に応じ medium〜max）・Kimi K3.1 Pro・GLM 5.3 系・Gemini Flash High・Devin（モデルと強さは台帳を参照）。Kimi K2.8 Preview・K3 は明示指定の互換経路で、実装のfallbackにはしない（敵対的レビューの担当は台帳を参照）。OpenCode GoはAI Worker候補から除外する。現行モデルと経路の正本は `agents.yaml#model_catalog` と `worker_delegation`。Devin の起動の条件と、追加利用を止める設定・任せ方は `skills/agent-dispatch/references/ai-worker-routing.md` を参照。
 
 **Fable 使用条件（2026-08-11・ctx-save）**: Fable は難所（設計・承認判断／原因不明バグの診断／ガバナンス領域編集）限定。調査・大量読み・軽作業は使わない（1ファイル・数行の直しは除く）。重い調査が主目的のセッションは、セッションモデル自体を Sonnet 既定で開始する（第二弾 2026-08-11）。正本・境界の全文は `agents.yaml` の `task_routing.fable_usage_policy`（`session_model_default` 含む）を参照（複製しない）。
 

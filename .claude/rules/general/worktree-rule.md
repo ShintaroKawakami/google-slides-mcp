@@ -41,9 +41,9 @@ Owner 2026-09-22: do not create a git worktree as a direct child of $HOME.
 - 既にこのタスク専用の worktree / branch にいる場合
 - 人間が明示承認した main 直接反映や初回 repo 作成など、branch-rule.md の注記に該当する例外の場合
 
-## 機密ファイル（MCP / .env）の自動 symlink
+## 機密ファイル（MCP / .env）の自動 symlink と生成
 
-worktree 作成時、git 追跡外の機密ファイル（`.mcp.json` / `.env` 系）は main worktree の実体へ**自動 symlink**される（git post-checkout hook 由来）。追加操作は不要。仕組み・手動再設置手順・非破壊の詳細は
+worktree 作成時、git 追跡外の `.env` 系・`.codex/config.toml`・`.warp/.mcp.json` は main へ自動 symlink され、`.mcp.json` / `.cursor/mcp.json` は平文を引き継がず CCE 専用設定のみ生成される（既存非上書き）。詳細・CaD・`branch_flag` 規約は
 `~/business/AGENT-HUB/docs/worktree-operations.md` を参照。
 
 ## git 管理外面への書き込み（2026-10-07 伸太郎承認）
