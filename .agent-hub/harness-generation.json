@@ -31,9 +31,9 @@
   ],
   "canonical_project": "google-slides-mcp",
   "effective_hashes": {
-    "claude": "f6449dd1a93bca5eba41982ab0e3cd31601f9998debe8aacf0abe6499f16f26e",
-    "codex": "f6449dd1a93bca5eba41982ab0e3cd31601f9998debe8aacf0abe6499f16f26e",
-    "warp": "f6449dd1a93bca5eba41982ab0e3cd31601f9998debe8aacf0abe6499f16f26e"
+    "claude": "780ce317404c5a8c816ee76761085860e468477c0036758abf1669ef9ddae964",
+    "codex": "780ce317404c5a8c816ee76761085860e468477c0036758abf1669ef9ddae964",
+    "warp": "780ce317404c5a8c816ee76761085860e468477c0036758abf1669ef9ddae964"
   },
   "harness_type": "mcp-server",
   "ledger_writer": {
@@ -42,7 +42,7 @@
   },
   "resolver_version": "1.1.0",
   "schema_version": 2,
-  "source_fingerprint": "sha256:85bd870afe2d8519fd01c9c3e0f62e004c24efb0d189f92f85fcbb4597ca239a",
+  "source_fingerprint": "sha256:84af44d50fd56b5728d8ea15ed6ba2c31b12bc07896095fb8985743b020016b5",
   "surfaces": [
     {
       "asset_revisions": [],
@@ -69,9 +69,9 @@
         }
       ],
       "client": "claude",
-      "content_digest": "sha256:b4b7076936993a821a18e969cdeff56853642917ab0e2212c1a4401f7e2eb932",
+      "content_digest": "sha256:48c44709d43dab19905ba6e8acd206c6edb7fc20e57d2a6cee51277e0137030f",
       "kind": "constitution",
-      "materialization_digest": "sha256:f7b9a17764ec1fdd95dbb879123aebea72fa8cdecf822dc96e1d944a668599c8",
+      "materialization_digest": "sha256:c1c5e6766e4f5a83c3a88e85ab0adc16c25939937372b0cb0692583ce9de7c50",
       "probe": "fresh-instruction-discovery",
       "source_revision": "sha256:84556fce4f422c96be97f32ac7e8c639f51e9854e32e3f28fce9ec115b90b11e",
       "symlink_policy": "forbidden",
@@ -206,9 +206,9 @@
         }
       ],
       "client": "codex",
-      "content_digest": "sha256:b4b7076936993a821a18e969cdeff56853642917ab0e2212c1a4401f7e2eb932",
+      "content_digest": "sha256:48c44709d43dab19905ba6e8acd206c6edb7fc20e57d2a6cee51277e0137030f",
       "kind": "constitution",
-      "materialization_digest": "sha256:1fba9383da4650ecb2a917fed1e61ca1fd4d9c50eb856330048145f5be37aad9",
+      "materialization_digest": "sha256:89eaf2620ac336125a829a57cb346d49e1f9f3afee77993ca78d5839d59e77c9",
       "probe": "fresh-instruction-discovery",
       "source_revision": "sha256:84556fce4f422c96be97f32ac7e8c639f51e9854e32e3f28fce9ec115b90b11e",
       "symlink_policy": "forbidden",
@@ -308,7 +308,7 @@
         }
       ],
       "client": "codex",
-      "content_digest": "sha256:b4b7076936993a821a18e969cdeff56853642917ab0e2212c1a4401f7e2eb932",
+      "content_digest": "sha256:48c44709d43dab19905ba6e8acd206c6edb7fc20e57d2a6cee51277e0137030f",
       "kind": "rule",
       "materialization_digest": "sha256:963d257c14e11a58ac134c4a1423d12588dec46ef223a97562ce6b995b038eac",
       "probe": "fresh-rule-discovery",
@@ -330,9 +330,9 @@
         }
       ],
       "client": "warp",
-      "content_digest": "sha256:b4b7076936993a821a18e969cdeff56853642917ab0e2212c1a4401f7e2eb932",
+      "content_digest": "sha256:48c44709d43dab19905ba6e8acd206c6edb7fc20e57d2a6cee51277e0137030f",
       "kind": "constitution",
-      "materialization_digest": "sha256:26f9566e9b0c8c78520f61cb3fb998210a57a11179ced948c4be4c3f4af40d56",
+      "materialization_digest": "sha256:6d0d9a98a6a88098569e945dc6cafe3c493cec8fd78f13528a12de2bb621484a",
       "probe": "fresh-instruction-discovery",
       "source_revision": "sha256:84556fce4f422c96be97f32ac7e8c639f51e9854e32e3f28fce9ec115b90b11e",
       "symlink_policy": "forbidden",
@@ -428,7 +428,7 @@
         }
       ],
       "client": "warp",
-      "content_digest": "sha256:b4b7076936993a821a18e969cdeff56853642917ab0e2212c1a4401f7e2eb932",
+      "content_digest": "sha256:48c44709d43dab19905ba6e8acd206c6edb7fc20e57d2a6cee51277e0137030f",
       "kind": "rule",
       "materialization_digest": "sha256:9abf1a3e2c623865d49012fbc31437fb7fd31dd26c1ceaab1f7a21edeef83b88",
       "probe": "fresh-rule-discovery",
