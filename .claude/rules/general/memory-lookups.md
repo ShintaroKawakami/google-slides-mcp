@@ -51,8 +51,8 @@ bare「マニュアル」だけなら「長文手順書か、イラスト掲示�
 |------|------|
 | 売上・取引・商品実績 | スマレジ / `jtt-smaregi-mcp` |
 | 施策・担当・期限・進捗 | Asana / `asana-mcp` |
-| 勤怠・シフト・出勤者 | 出パンダ / 将来の Depanda MCP |
-| 予約・来店予定 | よやくま / 将来の Yoyakuma MCP |
+| 勤怠・シフト・出勤者 | 出パンダ / `depanda-mcp`（接続を確認） |
+| 予約・来店予定 | よやくま / `yoyakuma-mcp`（接続を確認） |
 | 確定した方針・ルール・議事録 | プロジェクトの Markdown SSOT |
 | 横断分析・再利用する学び | G-Brain |
 | 作業途中の短期文脈 | Claude / Codex / Hermes の memory |

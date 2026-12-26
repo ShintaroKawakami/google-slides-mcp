@@ -1,6 +1,6 @@
 <!-- agents-md-card:start -->
 ### CARD: gbrain-recall — My GBrainで必要なsourceを読む
-- **いつ**: 相談・直し・判断の発話（毎回は探さない）
+- **いつ**: 毎回の応答前。相談・直し・判断は下表の追加確認も行う
 - **何を**: My GBrainから判断軸 `shintaro-gbrain` と技術 `tech-gbrain-shared` を読む。会社 `jtt-gbrain` は許可・取得可能なら追加。接続選択とsource指定は `.claude/skills/agentmemory-routing/SKILL.md`（HUB正本: `skills/agentmemory-routing/SKILL.md`） に従う
 - **できた状態**: `AVAILABLE` を確認した該当 brain を読んでから応答している（未確認・runtime unavailable は停止案内）
 - **詳細**: `.claude/rules/general/gbrain-recall.md`
@@ -26,7 +26,7 @@
 
 ## 1. 発火条件表
 
-**毎回の発言では探さない。** 相談・直し・判断のときだけ、応答を出す前に該当 brain を検索する。
+毎回、応答前に共通の brain-first に従い My GBrain を確認する。相談・直し・判断では、下表の必要な情報源のうち未確認のものを追加で検索する。
 
 | 発話・作業の性質 | 検索する先 | 例 |
 |---|---|---|
@@ -44,7 +44,7 @@
 - `jtt-gbrain` — **株式会社ジェイティティが無くなったら**意味を失う（人・取引先・PJ・会社としての戦略）
 - `tech-gbrain-shared` — **JTT と無関係のどのプロジェクトでも**使える（技術の知見）
 
-判断に迷う場合は検索する側に倒す（誤爆コストは低く、未検索コストは高い）。
+相手・送信先・権限が不明なら操作を止める。承認範囲内で戻せる内部作業だけ、前提を明記して進める。
 
 ## 1-bis. 接続の可用性とsource確認の境界
 

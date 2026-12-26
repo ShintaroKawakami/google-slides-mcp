@@ -41,11 +41,11 @@ foreign ownerへの `git push`、`gh pr create`、REST PR作成をfail-closeす�
 - main checkout は複数 AI / 複数セッションで共有されやすく、軽量変更でも HEAD を掴むと競合や cleanup 失敗の原因になる
 - Markdown や設定だけでも、PR にするとレビュー履歴・CI・merge 後確認・worktree cleanup が同じ型で残る
 - ツールごとに例外を残すと、Claude / Codex / Cursor / Kimi / Antigravity 間で運用がずれる
-- main の最新化は `git pull` ではなく、fetch-only と detached HEAD / 専用 verify worktree で確認すれば足りる
+- 取り込みの確認だけなら fetch-only と detached HEAD / 専用 verify worktree を使い、共有 checkout は更新しない
 
 ## AGENT-HUB の CI とマージ根拠（2026-07-30 STEP 4）
 
-AGENT-HUB の CI は `workflow_dispatch` + `ci/light` ラベル方式（pull_request 自動トリガーは 2026-07-24 に削除済み）。
+AGENT-HUB の CI は `.github/workflows/` の各発火条件を確認する。レビューとマージの必須条件を維持し、修正が承認範囲を超える場合は着手前に確認する。
 PR に checks が無い場合のマージ根拠は `merge-pr.py` のローカル軽量ゲート（`registries/merge-gate-suite.yaml`）。
 台帳未整備のリポでは従来どおり checks 0 件で通す（詳細: `skills/post-merge/SKILL.md`）。
 
@@ -57,7 +57,7 @@ AGENT-HUB から各 PJ へ配布した差分は、配布を実行した AI / 担
 `scripts/bootstrap-skills.py` / `scripts/deploy-skills.py` / `scripts/deploy-rules.py` /
 `/publish-deploy` など、上記を呼ぶ配布コマンド。
 
-配布先 PJ に tracked 差分が出た場合は、feature branch 作成 → 配布差分だけ commit → PR 作成 → CI/review 確認 →
+以下の配布先更新は承認済みの反映時に限る。配布先 PJ に tracked 差分が出た場合は、feature branch 作成 → 配布差分だけ commit → PR 作成 → CI/review 確認 →
 `merge-pr` でマージ → fetch-only + detached HEAD / verify worktree で取り込み確認 → worktree/branch cleanup →
 `git status --short` clean 確認 → **配布先 checkout への catch-up pull（`git -C <絶対パス> pull --ff-only`）と届いたことの grep 実測**、
 まで一連で完了する。**gitignored surface（`.claude/skills/*` symlink・`.mcp.json` 等）の新規配布は catch-up pull では届かず、

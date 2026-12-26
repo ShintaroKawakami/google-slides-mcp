@@ -31,9 +31,9 @@
   ],
   "canonical_project": "google-slides-mcp",
   "effective_hashes": {
-    "claude": "780ce317404c5a8c816ee76761085860e468477c0036758abf1669ef9ddae964",
-    "codex": "780ce317404c5a8c816ee76761085860e468477c0036758abf1669ef9ddae964",
-    "warp": "780ce317404c5a8c816ee76761085860e468477c0036758abf1669ef9ddae964"
+    "claude": "56cc719d000f75eaa688b9e2ef543089c481bbd3adfac576c27aeece1c0305c7",
+    "codex": "56cc719d000f75eaa688b9e2ef543089c481bbd3adfac576c27aeece1c0305c7",
+    "warp": "56cc719d000f75eaa688b9e2ef543089c481bbd3adfac576c27aeece1c0305c7"
   },
   "harness_type": "mcp-server",
   "ledger_writer": {
@@ -42,7 +42,7 @@
   },
   "resolver_version": "1.1.0",
   "schema_version": 2,
-  "source_fingerprint": "sha256:84af44d50fd56b5728d8ea15ed6ba2c31b12bc07896095fb8985743b020016b5",
+  "source_fingerprint": "sha256:638021a1998ce0205164fb6bccb29a543a7a4087861037b21e6b1e05f3442ab4",
   "surfaces": [
     {
       "asset_revisions": [],
@@ -69,9 +69,9 @@
         }
       ],
       "client": "claude",
-      "content_digest": "sha256:48c44709d43dab19905ba6e8acd206c6edb7fc20e57d2a6cee51277e0137030f",
+      "content_digest": "sha256:871818eb45f440e5c5a529f0cb88ae63f635eb04de1863a162fa5245bfc86a19",
       "kind": "constitution",
-      "materialization_digest": "sha256:c1c5e6766e4f5a83c3a88e85ab0adc16c25939937372b0cb0692583ce9de7c50",
+      "materialization_digest": "sha256:74560264749ff5bcb68cb18e5bd0dfd945601ea1a2c0c5bc32f2190f758cc8ba",
       "probe": "fresh-instruction-discovery",
       "source_revision": "sha256:84556fce4f422c96be97f32ac7e8c639f51e9854e32e3f28fce9ec115b90b11e",
       "symlink_policy": "forbidden",
@@ -83,15 +83,15 @@
       "asset_revisions": [
         {
           "asset_id": "ai-model-selection",
-          "source_revision": "541600c89ee2570019423327f499975b1a5d8750d089b8372c7f60ddb02ed2f2"
+          "source_revision": "1b856e58b2a4699379adddbd3b8860ee479464fb4a482f0e3ba665b94ff36fab"
         },
         {
           "asset_id": "ai-worker-watch",
-          "source_revision": "172825919aa56477cb0214b181f63ab3939a34fe1c478d4e1bb6c4f49303fe93"
+          "source_revision": "30864f471ebda42c95b6caa0ff1f551f8f1b6540165ce39646b8d68139520ab4"
         },
         {
           "asset_id": "branch-rule",
-          "source_revision": "aaafef95e692953857801d7741686fb10dfa999a90e98db138d76c4f0a4278af"
+          "source_revision": "bd793c573dcb391466238327e055c11624e281f82040ace2ddf140e42575fd4f"
         },
         {
           "asset_id": "claude-auto-worktree-lifecycle",
@@ -99,11 +99,11 @@
         },
         {
           "asset_id": "constructive-dissent",
-          "source_revision": "052787a500b3af3d5d974a4ba5db650fa4a7e94a2701ee1292320a78d0a2c605"
+          "source_revision": "cfc5e42b86657d08bca82cdff7ed0292d10f4db7dde1e0c4bfd10c62dc2dd8d9"
         },
         {
           "asset_id": "gbrain-recall",
-          "source_revision": "04bb275ad16a60542621e57ed22b3419579bf1ed22d28e5e6a90990f027901ce"
+          "source_revision": "a88f3738bd3de1a3d2f03f0746d455928f145eeb7254ef220498b2ae3339a0c9"
         },
         {
           "asset_id": "hooks-structure-rule",
@@ -123,11 +123,11 @@
         },
         {
           "asset_id": "memory-lookups",
-          "source_revision": "36f4c9c8d56d462534e1939c2b8964a1fe3de4fac04624e1a22acea9fb269bba"
+          "source_revision": "e537d1d13de54ade3e431830590eef13ad1f62b7c99b80581bc6940a551d2c11"
         },
         {
           "asset_id": "plan-approval-gate",
-          "source_revision": "170f8dde477648238417f30a60380ce53deb00ee380bfe84b6cbb9d09ab23922"
+          "source_revision": "e94b26823d101be3f56914daa40032eb8e37f884e8a6305d7889b81bd6fb550b"
         },
         {
           "asset_id": "plan-commitment-tracking",
@@ -143,7 +143,7 @@
         },
         {
           "asset_id": "responsive-both-viewports",
-          "source_revision": "c7be824deb9960711360bafb24e1d868f3c5d698e3dfd985c1c32b248594c357"
+          "source_revision": "59af0825eccc31a643023b389d7720c68fc91a5ab9fde01ef655cdef6de33a88"
         },
         {
           "asset_id": "settings-protection-coexistence",
@@ -151,7 +151,7 @@
         },
         {
           "asset_id": "sub-agent-scope-contract",
-          "source_revision": "2d4dd9ce85775f093a657eb8785b0a5b666fe295572c8ba4949e7c11e15cefc8"
+          "source_revision": "126966cdb5219c1c97f2d623c4d172fc4bceae400a90c2a9b4f4523c072388a9"
         },
         {
           "asset_id": "tool-availability-resolution",
@@ -167,15 +167,15 @@
         },
         {
           "asset_id": "worktree-rule",
-          "source_revision": "21fff355087f43dcc274a5625b26499de38aba7b6a4d90d536da631ab88f0108"
+          "source_revision": "3abe18940753c6d93dea2af0a883180a3e0cff8df1b95e4fa44f5a48e11fdd8d"
         }
       ],
       "client": "claude",
-      "content_digest": "sha256:ab287121fcf831a5faac4ab9c3b5b1621176d5b278d288540278f99fb6989f2b",
+      "content_digest": "sha256:babf4f926b5b3528ae02bddc826fede6a417cefc674f0f5d1cf601feb6fb81b8",
       "kind": "rule",
-      "materialization_digest": "sha256:8d4d264582b3371795b3a7ccc2db115d7a27dddfdb0153fd0fd7b5908fe4a7b4",
+      "materialization_digest": "sha256:2f7dd1dc995627e383f5ca95fb4b1e31f878b65b409ec3165a7001819b9f6461",
       "probe": "fresh-rule-discovery",
-      "source_revision": "sha256:0dfc60e3e86315f970c05359959c87017142fd5d3382bfd39d619bd7762d16e9",
+      "source_revision": "sha256:c2e4a3eb2ce9c1887cdd64b268c560fa5920e7eefa3268809ba3bc77f50950b5",
       "symlink_policy": "forbidden",
       "target": ".claude/rules",
       "writer_id": "deploy-rules",
@@ -206,9 +206,9 @@
         }
       ],
       "client": "codex",
-      "content_digest": "sha256:48c44709d43dab19905ba6e8acd206c6edb7fc20e57d2a6cee51277e0137030f",
+      "content_digest": "sha256:871818eb45f440e5c5a529f0cb88ae63f635eb04de1863a162fa5245bfc86a19",
       "kind": "constitution",
-      "materialization_digest": "sha256:89eaf2620ac336125a829a57cb346d49e1f9f3afee77993ca78d5839d59e77c9",
+      "materialization_digest": "sha256:4a2d54356f72131ebc0d24642ade472d25373f068d5dcdeafccfd76c251b91a0",
       "probe": "fresh-instruction-discovery",
       "source_revision": "sha256:84556fce4f422c96be97f32ac7e8c639f51e9854e32e3f28fce9ec115b90b11e",
       "symlink_policy": "forbidden",
@@ -220,27 +220,27 @@
       "asset_revisions": [
         {
           "asset_id": "ai-model-selection",
-          "source_revision": "541600c89ee2570019423327f499975b1a5d8750d089b8372c7f60ddb02ed2f2"
+          "source_revision": "1b856e58b2a4699379adddbd3b8860ee479464fb4a482f0e3ba665b94ff36fab"
         },
         {
           "asset_id": "ai-worker-watch",
-          "source_revision": "172825919aa56477cb0214b181f63ab3939a34fe1c478d4e1bb6c4f49303fe93"
+          "source_revision": "30864f471ebda42c95b6caa0ff1f551f8f1b6540165ce39646b8d68139520ab4"
         },
         {
           "asset_id": "branch-rule",
-          "source_revision": "aaafef95e692953857801d7741686fb10dfa999a90e98db138d76c4f0a4278af"
+          "source_revision": "bd793c573dcb391466238327e055c11624e281f82040ace2ddf140e42575fd4f"
         },
         {
           "asset_id": "codex-merge-closeout",
-          "source_revision": "c92aac57004b359758038c8327696fbd6087525c840967f2719df9c277b0cfb3"
+          "source_revision": "edc6bd48c4e1866bb8cbcbdaa915c88cfc7838b49031a418015fcf22a06b8ad8"
         },
         {
           "asset_id": "constructive-dissent",
-          "source_revision": "052787a500b3af3d5d974a4ba5db650fa4a7e94a2701ee1292320a78d0a2c605"
+          "source_revision": "cfc5e42b86657d08bca82cdff7ed0292d10f4db7dde1e0c4bfd10c62dc2dd8d9"
         },
         {
           "asset_id": "gbrain-recall",
-          "source_revision": "04bb275ad16a60542621e57ed22b3419579bf1ed22d28e5e6a90990f027901ce"
+          "source_revision": "a88f3738bd3de1a3d2f03f0746d455928f145eeb7254ef220498b2ae3339a0c9"
         },
         {
           "asset_id": "hooks-structure-rule",
@@ -260,11 +260,11 @@
         },
         {
           "asset_id": "memory-lookups",
-          "source_revision": "36f4c9c8d56d462534e1939c2b8964a1fe3de4fac04624e1a22acea9fb269bba"
+          "source_revision": "e537d1d13de54ade3e431830590eef13ad1f62b7c99b80581bc6940a551d2c11"
         },
         {
           "asset_id": "plan-approval-gate",
-          "source_revision": "170f8dde477648238417f30a60380ce53deb00ee380bfe84b6cbb9d09ab23922"
+          "source_revision": "e94b26823d101be3f56914daa40032eb8e37f884e8a6305d7889b81bd6fb550b"
         },
         {
           "asset_id": "plan-commitment-tracking",
@@ -280,7 +280,7 @@
         },
         {
           "asset_id": "responsive-both-viewports",
-          "source_revision": "c7be824deb9960711360bafb24e1d868f3c5d698e3dfd985c1c32b248594c357"
+          "source_revision": "59af0825eccc31a643023b389d7720c68fc91a5ab9fde01ef655cdef6de33a88"
         },
         {
           "asset_id": "settings-protection-coexistence",
@@ -288,7 +288,7 @@
         },
         {
           "asset_id": "sub-agent-scope-contract",
-          "source_revision": "2d4dd9ce85775f093a657eb8785b0a5b666fe295572c8ba4949e7c11e15cefc8"
+          "source_revision": "126966cdb5219c1c97f2d623c4d172fc4bceae400a90c2a9b4f4523c072388a9"
         },
         {
           "asset_id": "tool-availability-resolution",
@@ -304,15 +304,15 @@
         },
         {
           "asset_id": "worktree-rule",
-          "source_revision": "21fff355087f43dcc274a5625b26499de38aba7b6a4d90d536da631ab88f0108"
+          "source_revision": "3abe18940753c6d93dea2af0a883180a3e0cff8df1b95e4fa44f5a48e11fdd8d"
         }
       ],
       "client": "codex",
-      "content_digest": "sha256:48c44709d43dab19905ba6e8acd206c6edb7fc20e57d2a6cee51277e0137030f",
+      "content_digest": "sha256:871818eb45f440e5c5a529f0cb88ae63f635eb04de1863a162fa5245bfc86a19",
       "kind": "rule",
-      "materialization_digest": "sha256:963d257c14e11a58ac134c4a1423d12588dec46ef223a97562ce6b995b038eac",
+      "materialization_digest": "sha256:0eb7ccb666405fff8cfeab376045cd09785f1df207066d36a50a75b0f9946a65",
       "probe": "fresh-rule-discovery",
-      "source_revision": "sha256:df10c7f9719af8a0f7b397d8b5c498974e197e605714fc2c0bd0eeaca07496a7",
+      "source_revision": "sha256:48226759d168d07dc21fafb217eea2abba5d85c5927c025d9f505b50cfc7e0b5",
       "symlink_policy": "forbidden",
       "target": "AGENTS.md",
       "writer_id": "generate-agents-md",
@@ -330,9 +330,9 @@
         }
       ],
       "client": "warp",
-      "content_digest": "sha256:48c44709d43dab19905ba6e8acd206c6edb7fc20e57d2a6cee51277e0137030f",
+      "content_digest": "sha256:871818eb45f440e5c5a529f0cb88ae63f635eb04de1863a162fa5245bfc86a19",
       "kind": "constitution",
-      "materialization_digest": "sha256:6d0d9a98a6a88098569e945dc6cafe3c493cec8fd78f13528a12de2bb621484a",
+      "materialization_digest": "sha256:ab02f88c44682bf4e1b8b7c2431046b9a34441cb5e57dc0c774413633b9dd256",
       "probe": "fresh-instruction-discovery",
       "source_revision": "sha256:84556fce4f422c96be97f32ac7e8c639f51e9854e32e3f28fce9ec115b90b11e",
       "symlink_policy": "forbidden",
@@ -344,23 +344,23 @@
       "asset_revisions": [
         {
           "asset_id": "ai-model-selection",
-          "source_revision": "541600c89ee2570019423327f499975b1a5d8750d089b8372c7f60ddb02ed2f2"
+          "source_revision": "1b856e58b2a4699379adddbd3b8860ee479464fb4a482f0e3ba665b94ff36fab"
         },
         {
           "asset_id": "ai-worker-watch",
-          "source_revision": "172825919aa56477cb0214b181f63ab3939a34fe1c478d4e1bb6c4f49303fe93"
+          "source_revision": "30864f471ebda42c95b6caa0ff1f551f8f1b6540165ce39646b8d68139520ab4"
         },
         {
           "asset_id": "branch-rule",
-          "source_revision": "aaafef95e692953857801d7741686fb10dfa999a90e98db138d76c4f0a4278af"
+          "source_revision": "bd793c573dcb391466238327e055c11624e281f82040ace2ddf140e42575fd4f"
         },
         {
           "asset_id": "constructive-dissent",
-          "source_revision": "052787a500b3af3d5d974a4ba5db650fa4a7e94a2701ee1292320a78d0a2c605"
+          "source_revision": "cfc5e42b86657d08bca82cdff7ed0292d10f4db7dde1e0c4bfd10c62dc2dd8d9"
         },
         {
           "asset_id": "gbrain-recall",
-          "source_revision": "04bb275ad16a60542621e57ed22b3419579bf1ed22d28e5e6a90990f027901ce"
+          "source_revision": "a88f3738bd3de1a3d2f03f0746d455928f145eeb7254ef220498b2ae3339a0c9"
         },
         {
           "asset_id": "hooks-structure-rule",
@@ -380,11 +380,11 @@
         },
         {
           "asset_id": "memory-lookups",
-          "source_revision": "36f4c9c8d56d462534e1939c2b8964a1fe3de4fac04624e1a22acea9fb269bba"
+          "source_revision": "e537d1d13de54ade3e431830590eef13ad1f62b7c99b80581bc6940a551d2c11"
         },
         {
           "asset_id": "plan-approval-gate",
-          "source_revision": "170f8dde477648238417f30a60380ce53deb00ee380bfe84b6cbb9d09ab23922"
+          "source_revision": "e94b26823d101be3f56914daa40032eb8e37f884e8a6305d7889b81bd6fb550b"
         },
         {
           "asset_id": "plan-commitment-tracking",
@@ -400,7 +400,7 @@
         },
         {
           "asset_id": "responsive-both-viewports",
-          "source_revision": "c7be824deb9960711360bafb24e1d868f3c5d698e3dfd985c1c32b248594c357"
+          "source_revision": "59af0825eccc31a643023b389d7720c68fc91a5ab9fde01ef655cdef6de33a88"
         },
         {
           "asset_id": "settings-protection-coexistence",
@@ -408,7 +408,7 @@
         },
         {
           "asset_id": "sub-agent-scope-contract",
-          "source_revision": "2d4dd9ce85775f093a657eb8785b0a5b666fe295572c8ba4949e7c11e15cefc8"
+          "source_revision": "126966cdb5219c1c97f2d623c4d172fc4bceae400a90c2a9b4f4523c072388a9"
         },
         {
           "asset_id": "tool-availability-resolution",
@@ -424,15 +424,15 @@
         },
         {
           "asset_id": "worktree-rule",
-          "source_revision": "21fff355087f43dcc274a5625b26499de38aba7b6a4d90d536da631ab88f0108"
+          "source_revision": "3abe18940753c6d93dea2af0a883180a3e0cff8df1b95e4fa44f5a48e11fdd8d"
         }
       ],
       "client": "warp",
-      "content_digest": "sha256:48c44709d43dab19905ba6e8acd206c6edb7fc20e57d2a6cee51277e0137030f",
+      "content_digest": "sha256:871818eb45f440e5c5a529f0cb88ae63f635eb04de1863a162fa5245bfc86a19",
       "kind": "rule",
-      "materialization_digest": "sha256:9abf1a3e2c623865d49012fbc31437fb7fd31dd26c1ceaab1f7a21edeef83b88",
+      "materialization_digest": "sha256:7afa6e11addcb17c49d1480f9dbdc4e074bbaed4d16f5bff56f2de3accb88bf0",
       "probe": "fresh-rule-discovery",
-      "source_revision": "sha256:5c1a4a2ff40a2263a395eccdb60cf815b5d00f66afd7ed12dd60cf14b4b3a265",
+      "source_revision": "sha256:0a1c1cd1c8709c079d384ddd3908e4a11424011d2a6d0e99661de61d505e3c3e",
       "symlink_policy": "forbidden",
       "target": "AGENTS.md",
       "writer_id": "generate-agents-md",
