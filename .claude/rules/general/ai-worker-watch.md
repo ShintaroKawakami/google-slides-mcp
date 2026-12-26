@@ -6,39 +6,9 @@
 - **詳細**: `.claude/rules/general/ai-worker-watch.md`
 <!-- agents-md-card:end -->
 
-<!-- [2026-08-28][feat] AI worker / PR CI の見張り義務化
-背景:
-  - ユーザー依頼意図: 2026-08-27、AI worker が2本とも正常終了したのに、翌朝 09:50 に利用者が話しかけるまで
-    12時間（実測 idle_seconds: 42944）レビュー待ちで止まっていた。AI が動き出すきっかけが「利用者の発言」
-    しか無いため。MCP は job 終端時に ~/.cache/agent-hub/ai-worker-mcp/jobs/<job_id>.terminal を書いている
-    （2026-08-08 実装済み）が、旗を置く側はあっても見張る側が無かった。同じ第1段で見張りスクリプト2本
-    （scripts/watch-worker-job.sh / scripts/watch-pr-checks.sh）を別ブランチで実装済み。本ルールはそれを
-    「使うことを義務にする」文書として新規作成する。
-  - 守るべき業務ルール: 見張りは親セッションの background プロセスとして立てる（サブエージェントに完了待ち
-    をさせると停止ループする＝ Tech G-Brain `subagent-background-wait-stall`）。見張りから自動 cancel・
-    自動 retry はしない（未コミット成果を壊す）。セッションが死ねば見張りも道連れになる（外から見る第3層
-    の孤児スキャンは 2026-08-28 時点で未実装・第2段で実装予定）。
-  - 他案不採用理由:
-    (1) ルールを書かず PM の記憶に任せる案は、書いた本人が忘れるため不採用（2026-08-27 の12時間放置が
-        まさにそれ）。
-    (2) MCP 本体を改造して能動通知させる案は、旗（`.terminal` ファイル）は既に置かれており見張る側だけで
-        足りるため不採用（常駐 infra の改造はコストが高い）。
-対応: watch-worker-job.sh / watch-pr-checks.sh を background 起動する義務・禁止事項・終了コードの読み方・
-  未実装の第3層の明記を .claude/rules/general/ai-worker-watch.md へ新規作成する。
--->
-
 # AI Worker / PR CI の見張りルール（無言待ち禁止）
 
-## なぜ必要か
-
-2026-08-27、AI worker が2本とも正常終了していたのに、翌朝 09:50 に利用者が話しかけるまで **12時間**
-レビュー待ちで止まっていた（実測 `idle_seconds: 42944`）。AI が動き出すきっかけが「利用者の発言」しか
-無かったため。
-
-MCP は job 終端時に `~/.cache/agent-hub/ai-worker-mcp/jobs/<job_id>.terminal` を書いている
-（2026-08-08 実装済み）。旗を置く側はあったが、**見張る側が無かった**。見張りスクリプト2本
-（`scripts/watch-worker-job.sh` / `scripts/watch-pr-checks.sh`）を実装済みのため、本ルールは
-それを**使うことを義務**にする。
+見張りには `scripts/watch-worker-job.sh` / `scripts/watch-pr-checks.sh` を使うこと。経緯は AGENT-HUB の `skills/agent-dispatch/references/watch-background.md` を参照。
 
 ## 使い方
 
@@ -129,7 +99,7 @@ PM は把握していなかった）。
 ## セッションが死んだ場合
 
 この見張りは親セッションの子プロセスなので、セッションが死ねば道連れになる。外から見る第3層
-（Hermes からの孤児スキャン）が別途構想されているが、**2026-08-28 時点では未実装（第2段で実装予定）**。
+（Hermes からの孤児スキャン）には AGENT-HUB の `skills/mac-mini-ops/scripts/scan-orphan-worker-jobs.py` がある。定期稼働は別途確認する。
 現時点で「ある」ものとして扱わない。
 
 ---

@@ -35,8 +35,8 @@ paths:
 ## 0-bis. Codex 指名時の固定ルール
 
 - **`codexで実装` / `Codexで実装` / `codex実装` / `Codex実装`** と言われた時だけ、Codex 実装として扱う。
-- Codex 実装は `agents.yaml#worker_delegation.codex_model_routing` で **Codexの台帳既定**（無効時は fallback の GPT-6 Luna）に解決する。作業量・難度に応じて **medium / high / xhigh / max** を使い分ける（既定 max）。GPT-6 Sol は PM・レビュー専用。旧世代と Spark は実装候補にしない。
-- Codex の敵対的レビューは `agents.yaml#task_routing.adversarial_review` を参照する。**GPT-6 Sol は medium 既定**で、難度に応じて high / xhigh へ上げる。
+- Codex 実装は `agents.yaml#worker_delegation.codex_model_routing` で **Codexの台帳既定**（無効時は該当 role の fallback_catalog_entry）に解決する。作業量・難度に応じて **medium / high / xhigh / max** を使い分ける（既定 max）。PM・レビュー専用モデルを実装に使わない。旧世代と Spark は実装候補にしない。
+- Codex の敵対的レビューは `agents.yaml#task_routing.adversarial_review` を参照する。同項の catalog_entry と codex_default_effort を使い、難度に応じて codex_difficult_efforts から選ぶ。
 - Codex の Fast は **明示指定時だけ**許可する。自動選択では標準速度を使う。
 - 週次枠は10%を予備として残す。上限到達、残量不明、古い計測値では Codex 実装を停止し、別の利用可能な provider を選ぶ。
 - モデルを更新するときは `agents.yaml` の catalog entry と役割参照だけを変更する。コードやこのルールへ runtime ID を追加しない。
@@ -98,7 +98,7 @@ paths:
 | 仕様が明確・クリーンさ重視・UI/結線・お手本コード | **CodeBar残量が多い高品質候補（GLM / Codexの台帳既定 / Kimi K3.1 Pro / Gemini High）** | 固定 provider に寄せず、残量と task fit の同じ品質帯から選ぶ |
 | 通常の実装 / DB・認証・本番・横断 | **CodeBar残量が多い高品質候補** | 明示の安全条件・難度条件を残量加点で覆さない |
 | 小〜中の明確な実装 | **Codexの台帳既定 または残量に余裕のある Kimi K3.1 Pro / GLM / Gemini High** | Codex 実装は台帳の実装モデル（fallbackも台帳参照）・effort max。Kimi 実装はK3.1 Pro |
-| 難所・広域変更 | **同じ実装候補から task fit で選ぶ** | GPT-6 Sol はPM・レビュー専用。Codex実装時は台帳の実装モデル（fallbackも台帳参照）・effort max |
+| 難所・広域変更 | **同じ実装候補から task fit で選ぶ** | PM・レビュー専用モデルを実装に使わない。Codex実装時は台帳の実装モデル（fallbackも台帳参照）・effort max |
 | 複雑バックエンド・高品質候補の枯渇時 | **役割resolverが返す利用可能候補** | `agents.yaml#subagent_routing` の順序に従う |
 | 巨大 context の読み込み・リポ横断調査 | **Kimi K3.1 Pro**（参謀。実装で選ばれた場合も同じ高品質枠） | 1M context 対応。用途に応じて参謀と職人を分ける |
 

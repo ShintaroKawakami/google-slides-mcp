@@ -71,6 +71,8 @@ AI は該当ファイルを `Read` で直接読んで補う。詳細・許可リ
 
 block-main-commit hook は cwd 変更を伴う複合コマンドでの main 直 commit を fail-closed で deny する。AI セッション（cwd=main）から worktree の feature branch へ commit / push する時は:
 
+同一リポジトリで Claude が専用 worktree に移動できる場合は `claude-auto-worktree-lifecycle.md` に従い、移動先の枝と cwd を確認して作業する。別リポジトリに EnterWorktree は使わない。引継ぎは対象 PJ の専用 worktree と許可範囲を指定する。main 直書きは禁止。main に留まる場合は以下に従う。
+
 1. **`isolation: "worktree"` 付きサブエージェントに委譲する**（正攻法）。
 2. isolation 指定ができない場合のみ、GitHub API / connector で remote feature branch commit → PR → CI → merge の fallback を使う（main 直更新は禁止のまま）。
 3. commit/push を含まない操作（`git add` / `git status` / `gh pr create` 等）はメインセッションから直接 `cd <worktree> && ...` してよい。
